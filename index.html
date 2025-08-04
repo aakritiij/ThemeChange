@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Admin Dashboard</title>
+  <style>
+    :root {
+      --bg: white;
+      --text: black;
+      --header: green;
+      --sidebar: #f0f0f0;
+      --footer: green;
+    }
+
+    .dark {
+      --bg: #111;
+      --text: #eee;
+      --header: #222;
+      --sidebar: #333;
+      --footer: #222;
+    }
+
+    body {
+      margin: 0;
+      font-family: sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      display: grid;
+      grid-template-areas:
+        "header header"
+        "sidebar main"
+        "footer footer";
+      grid-template-columns: 150px 1fr;
+      grid-template-rows: auto 1fr auto;
+      height: 100vh;
+      border: 1px solid black;
+    }
+
+    header {
+      grid-area: header;
+      background: var(--header);
+      color: white;
+      padding: 10px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    aside {
+      grid-area: sidebar;
+      background: var(--sidebar);
+      padding: 10px;
+    }
+
+    main {
+      grid-area: main;
+      padding: 10px;
+    }
+
+    footer {
+      grid-area: footer;
+      background: var(--footer);
+      color: white;
+      text-align: center;
+      padding: 5px;
+    }
+
+    a {
+      color: purple;
+    }
+
+    button {
+      padding: 5px 10px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div>Admin Dashboard</div>
+    <button onclick="switchTheme()">Toggle Dark Mode</button>
+  </header>
+
+  <aside>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Users</a></li>
+      <li><a href="#">Settings</a></li>
+    </ul>
+  </aside>
+
+  <main>
+    <h3>Welcome, Admin!</h3>
+    <p>This website is made by Aakriti Jaketia, UID: 23BIS70017.</p>
+  </main>
+
+  <footer>
+    © 2025 Admin Panel
+  </footer>
+
+  <script>
+    function switchTheme() {
+      document.body.classList.toggle('dark');
+    }
+  </script>
+</body>
+</html>
